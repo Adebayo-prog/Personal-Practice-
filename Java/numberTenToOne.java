@@ -1,4 +1,4 @@
-public class numberOneToTen{
+public class numberTenToOne{
 public static void main(String[] args){
 
   for(int number = 10; number >= 1; number--){
